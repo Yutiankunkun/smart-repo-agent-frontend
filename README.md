@@ -2,7 +2,7 @@
 
 A practice project — React + Tailwind CSS frontend for student management and AI meeting assistant.
 
-> **Note:** This frontend was built with [vibe coding](https://cursor.com) (AI-assisted development).
+> **Note:** This frontend was built with vibe coding.
 
 ## Tech Stack
 

@@ -44,13 +44,13 @@ npm run build
 
 ## Docker & EC2 (full stack)
 
-The parent repository runs the UI and API with **Docker Compose** and **Nginx** on port **8080**. From the repo root:
+The parent repository runs the UI and API with **Docker Compose** and **Nginx** on port **80**. From the repo root:
 
 ```bash
 docker compose up -d --build
 ```
 
-Then open `http://<your-host>:8080`. No separate CORS setup is required for the browser when using this layout.
+Then open `http://<your-host>`. No separate CORS setup is required for the browser when using this layout.
 
 ## Features
 

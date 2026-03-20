@@ -20,15 +20,37 @@ npm run dev
 
 Runs at http://localhost:5173 by default.
 
+## API base URL
+
+By default the app calls `http://localhost:8000`. For production builds behind Nginx (Docker / EC2), the API is served under the same origin at `/api`; the Docker image sets `VITE_API_BASE_URL=/api` at build time.
+
+To override locally, create `.env` (or `.env.local):
+
+```env
+VITE_API_BASE_URL=http://localhost:8000
+```
+
+Use a relative path when the API is on the same host under `/api`:
+
+```env
+VITE_API_BASE_URL=/api
+```
+
 ## Build
 
 ```bash
 npm run build
 ```
 
-## Environment
+## Docker & EC2 (full stack)
 
-Backend API defaults to `http://localhost:8000`. Ensure the backend is running.
+The parent repository runs the UI and API with **Docker Compose** and **Nginx** on port **8080**. From the repo root:
+
+```bash
+docker compose up -d --build
+```
+
+Then open `http://<your-host>:8080`. No separate CORS setup is required for the browser when using this layout.
 
 ## Features
 
